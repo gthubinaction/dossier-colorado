@@ -31,9 +31,8 @@ Se você quiser adaptar o plano para outro clube ou contexto, baixe a versão `.
 
 ## Citação sugerida
 
-> Silva, Cristian. *Dossier Colorado: Renovar o Futuro do Celeiro de Ases*. Porto Alegre, 2026. Disponível em: https://github.com/SEU-USUARIO/dossier-colorado
+> Silva, Cristian. *Dossier Colorado: Renovar o Futuro do Celeiro de Ases*. Porto Alegre, 2026. Disponível em: https://github.com/gthubinaction/dossier-colorado
 
-*(Substitua `SEU-USUARIO` pelo seu nome de usuário no GitHub.)*
 
 ## Contexto
 
